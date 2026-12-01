@@ -1,0 +1,28 @@
+# 依賴與建置產物
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# 環境變數與機密設定（僅保留 .env.example 範本）
+.env
+.env.*
+!.env.example
+
+# Apps Script clasp 本機設定（含 scriptId）
+.clasp.json
+
+# 本機測試或真實救護資料檔（避免個資外洩）
+*.xlsx
+*.xls
+*.csv
+
+# 系統與編輯器暫存檔
+.DS_Store
+Thumbs.db
+*.local
+*.log
+npm-debug.log*
+.vscode/*
+!.vscode/extensions.json
+.idea/
